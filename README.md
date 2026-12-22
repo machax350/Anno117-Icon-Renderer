@@ -2,6 +2,8 @@
 
 An unofficial companion script for [Anno117BlenderTools](https://github.com/xormenter/Anno117BlenderTools) by xormenter. It renders selected Blender meshes into square, transparent PNG icon candidates using the add-on's existing preview camera and lighting, with added fill light.
 
+**Download:** [anno117_icon_renderer.py](https://raw.githubusercontent.com/machax350/Anno117-Icon-Renderer/main/anno117_icon_renderer.py) (save the Python file; do not run it outside Blender).
+
 ## Features
 
 - Four candidate views (0°, 90°, 180°, 270°) by default.
@@ -44,7 +46,7 @@ Camera framing is provided by the upstream add-on. View orientation depends on t
 
 ## Validation
 
-The original script produced working icons in Blender 5.3.1 with the Anno 117 add-on. For this generalized release, the mesh-copy/material handling, scene cleanup and error path were tested in Blender 4.3.2. Four transparent 128 × 128 PNGs were also rendered using the v0.9.4 preview functions with an adapted CPU rendering backend in that test environment. The .blend file remained byte-for-byte unchanged. The complete updated script has not yet been tested against the installed Blender 5.3+ extension; use a saved copy of your model.
+The original script produced working icons in Blender 5.3.1 with the Anno 117 add-on. For this generalized release, the mesh-copy/material handling, scene cleanup and error path were tested in Blender 4.3.2. Four transparent 128 × 128 PNGs were also rendered using the v0.9.4 preview functions with adapted EEVEE and Cycles engine identifiers in that test environment. The .blend file remained byte-for-byte unchanged. The complete updated script has not yet been tested against the installed Blender 5.3+ extension; use a saved copy of your model.
 
 ## 日本語
 
